@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore(deps)"
+    # Version updates wait 30 days after a release before Dependabot proposes
+    # them. Security updates are exempt and still arrive immediately.
+    cooldown:
+      default-days: 30
